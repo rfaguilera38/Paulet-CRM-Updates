@@ -1,7 +1,7 @@
 {
   "app": "Paulet CRM",
   "version": "1.0.1",
-  "download_url": "",
+  "download_url": "https://github.com/rfaguilera38/Paulet-CRM-Updates/releases/download/v1.0.1/Paulet-CRM-1.0.1.zip",
   "mandatory": false,
-  "notes": "Primera versión estable de Paulet CRM."
+  "notes": "Actualización de prueba de Paulet CRM 1.0.1."
 }
